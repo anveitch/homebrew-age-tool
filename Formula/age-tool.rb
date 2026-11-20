@@ -1,18 +1,18 @@
 class AgeTool < Formula
   desc "A full featured AGE encryption management tool for encrypting, decrypting and managing AGE key pairs with audit logging"
   homepage "https://github.com/anveitch/age-tool"
-  version "1.2.0"
+  version "1.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/anveitch/age-tool/releases/download/v1.2.0/age-tool-macos-arm64"
-  sha256 "0c73ce770326014ba7548d8853396187869f70405ec823a13a938e7f806c1a43"
+      url "https://github.com/anveitch/age-tool/releases/download/v1.2.1/age-tool-macos-arm64"
+      sha256 "ff2a938566320793d5ec6c7c42d53198fc543cee208a448cd7e7798190232e67"
     end
 
     on_intel do
-      url "https://github.com/anveitch/age-tool/releases/download/v1.2.0/age-tool-macos-intel"
-  sha256 "927050f1e586c2fbdd1e5af45515d9d3ac7b44c63b73f9eb9195a8f71bd04c76"
+      url "https://github.com/anveitch/age-tool/releases/download/v1.2.1/age-tool-macos-intel"
+      sha256 "6115ddd3f30e8675ee6b26e1552179c31cbd14113490dc96aaaa573f48169baa"
     end
   end
 
